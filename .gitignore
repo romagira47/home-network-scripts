@@ -1,0 +1,5 @@
+__pycache__/
+.env.local
+.pytest_cache/
+dist/
+node_modules/
